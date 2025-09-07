@@ -1,0 +1,144 @@
+#bubble{
+    background:linear-gradient(to left, #ff7a29,#ff2a2a);
+    width: 150px;
+    border: 2px linear-gradient(to left, #ff7a29,#ff2a2a) solid ;
+    height: 150px;
+    border-radius: 50%;
+    margin-left:70%;
+    display:inline-block;
+    position:absolute;
+    animation:fade 2s ease-in-out infinite alternate;
+}
+@keyframes fade{
+    0%{transform: translateX(50);}
+    100%{transform: translateX(2vw);}
+}
+#bubble1{
+    background-color: #b2b2b2;
+    width: 50px;
+    opacity:0.4;
+    border: 1px #b2b2b2 solid;
+    height: 50px;
+    margin-top:1%;
+    border-radius: 50%;
+    display:inline-block;
+    position: relative;
+    margin-left: 87%;
+    animation:slide 2s ease-in-out infinite alternate;
+}
+@keyframes slide{
+    0%{transform: translateX(50);}
+    100%{transform: translateX(2vw);}
+}
+#bubble2{
+    background-color:#ff2a2a;
+    width: 70px;
+    border: 2px #ff2a2a solid ;
+    height: 70px;
+    border-radius: 50%;
+    margin-top: 4%;
+    margin-left:92%;
+    display:inline-block;
+        animation:fadein ease-in-out 2s infinite alternate;
+}
+
+@keyframes fadein{
+    0%{transform: translateX(50);}
+    100%{transform: translateX(2vw);}
+}
+body{
+    background-image: url(hello.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container{
+    margin:5%;
+}
+#bubble3{
+    background:linear-gradient(to left, #ff2a2a,#870909);
+    width: 250px;
+    border: 2px linear-gradient(to left, #ff7a29,#ff2a2a) solid ;
+    height: 250px;
+    border-radius: 50%;
+    margin-left:-83%;
+    margin-top: 18%;
+    display:inline-block;
+    position: absolute;
+    animation:fade 2s ease-in-out infinite alternate;
+}
+@keyframes fade{
+    0%{transform: translateX(50);}
+    100%{transform: translateX(2vw);}
+}
+#bubble4{
+    background:linear-gradient(to left, #cd7742,#a50d0d);
+    width: 130px;
+    border: 2px linear-gradient(to left, #ff7a29,#ff2a2a) solid ;
+    height: 130px;
+    margin-top: 17%;
+    border-radius: 50%;
+    display:inline-block;
+    margin-left: 16%;
+    position:relative;
+    animation:slide 2s ease-in infinite alternate;
+}
+@keyframes slide{
+    0%{transform: translateX(50);}
+    100%{transform: translateX(2vw);}
+}
+#boundry{
+    color:white;
+    font-family: 'Poppins';
+    font-weight: 900;
+    font-size:72px;
+    margin-left: 24%;
+    width: 50%;
+    text-align: center;
+    margin-top: -30%;
+    animation:slideit 2s ease-in infinite alternate;
+}
+@keyframes slideit{
+    0%{transform: scale(1.3);opacity:0.4}
+        50%{transform: translateX(1);opacity: 1;}
+    100%{transform: translateX(1.1);opacity: 0.8;}
+}
+#collect{
+    color:whitesmoke;
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size:16px;
+    margin-left: 24%;
+    width: 50%;
+    margin-top:-3%;
+    opacity:0.6;
+    text-align: center;
+        animation:wow 2s ease-in infinite alternate;
+
+}
+@keyframes wow{
+    0%{transform: scale(1.2);opacity:0.4}
+        50%{transform: translateX(1);opacity: 1;}
+    100%{transform: translateX(1.05);opacity: 0.8;}
+}
+#more{
+    color:whitesmoke;
+    font-family: 'Inter';
+    font-weight: 400;
+    background-color:rgba(255, 255, 255, 0.15);
+    border:2px rgba(255, 255, 255, 0.15) solid;
+    border-radius: 5px;
+    font-size:18px;
+    margin-left: 44%;
+    margin-top:0%;
+    padding: 1%;
+    opacity:0.6;
+    text-align: center;
+animation:wo 2s ease-in infinite alternate;
+
+}
+@keyframes wo{
+    0%{transform: scale(0.8);opacity:0.4}
+        50%{transform: translateX(1);opacity: 1;}
+    100%{transform: translateX(0.9);opacity: 0.8;}
+}
